@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA Funeral </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="Providing our customers with great plans to burry their loved ones">
+     <meta name="Keywords"
+         content="funeral plan amd choice of cuskets">
+         <title>OMEGA Funeral Parlour</title>
+         <link rel="stylesheet" herf="styles.css">
+         <meta property="og:url" content="https://www.facebook.com/OMEGA/">
+         <meta property="og:tittle" content="OMEGA Funeral Parlour">
+         <meta property="og:description" content="Providing our customers with great plans to burry their loved ones">
+         <meta property="og:image" content="../company_logo/ourLogo.jpg"> <!--Dummy,create real one-->
+</head>
+ <body>
+    <header>
+        <nav>
+            <h1>OMEGA Funeral Parlour</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">aboutus</a></li>
+                <li><a href="services.html">services</a></li>
+                <li><a href="enquiry.html">enquiry</a></li>
+                <li><a href="contactus.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        
+        <img src="images.html/logo.png" alt=" OMEGA Funeral Parlour " height="250" width="260"/>
+        <form name="myform" action="action_page.php" onsubmit="return formValidation()" method="post"></form>
+        <!--system accepts the name of user and displays it in a 'welcome' message-->
+        <h3 style="text-align: left;" id="userFirstName"></h3></label>
+        <h2>Welcome to OMEGA Funeral Parlour</h2>
+        <p>Experience easy access to bury your loved one by selecting a service ot plan to bury them.</p>
+        <a href="services.html" class="btn">View services</a>
+        </ol>
+        <p>
+        <table border="solid">
+          <p>Below is a comparison of our Funeral Cover Plans (for dependents)</p>
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Plan</th>
+        <th>Cover Amount</th>
+        <th>Monthly Premium</th>
+        <th>Key Benefits</th>
+    </tr>
+
+    <tr>
+        <td><b>Basic Cover Plan</b></td>
+        <td>R10,000 – R20,000</td>
+        <td>From R80 p/m</td>
+        <td>
+            • Classic coffin/casket options<br>
+            • Hearse & 1 family car (30km radius)<br>
+            • Mortuary services included<br>
+            • Tent, chairs & PA system for the funeral<br>
+            • Registration of death & documentation support<br>
+            • Family grief counselling (1 session)
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Standard Cover Plan</b></td>
+        <td>R30,000 – R50,000</td>
+        <td>From R150 p/m</td>
+        <td>
+            • Upgraded coffin/casket options<br>
+            • Hearse & 2 family cars (50km radius)<br>
+            • Mortuary + embalming services<br>
+            • Tent, chairs, PA system & catering support<br>
+            • Headstone contribution (up to R5,000)<br>
+            • Extended grief counselling (3 sessions)
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Premium Cover Plan</b></td>
+        <td>R70,000 – R100,000</td>
+        <td>From R250 p/m</td>
+        <td>
+            • Luxury coffin/casket (choice of finishes)<br>
+            • Hearse & 3 family cars (100km radius)<br>
+            • Mortuary, embalming & repatriation (within SA)<br>
+            • Full funeral setup: tent, chairs, PA system & catering<br>
+            • Full headstone cover (up to R15,000)<br>
+            • Comprehensive grief counselling (family package)<br>
+            • Cash payout assistance within 48 hours
+        </td>
+    </tr>
+</table>
+
+<section>
+    <h3 align="center">Please Insert Your Information So That We Can Assist You</h3>
+    <div class="myHeading">
+        <h3>User registration form</h3>
+    </div>
+    <hr>
+    <form id="registerForm" method="POST" onsubmit="return validateForm()">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="firstName">First name:</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter first name">
+                    <span class="error" id="firstNameError"></span>
+                </div>
+                <div class="input-group">
+                    <label for="lastName">Last name:</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter last name">
+                    <span class="error" id="lastNameError"></span>
+                </div>
+            </div>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender">
+                        <option value="">--Select gender--</option>
+                        <option value="Female">Female</option>
+                        <option value="Male">Male</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error" id="genderError"></span>
+                </div>
+                <div class="input-group">
+                    <label for="race">Race:</label>
+                    <select id="race" name="race">
+                        <option value="">--Select race--</option>
+                        <option value="African">African</option>
+                        <option value="Coloured">Coloured</option>
+                        <option value="White">White</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error" id="raceError"></span>
+                </div>
+            </div>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob" name="dob" placeholder="YYYY-MM-DD">
+                    <span class="error" id="dobError"></span>
+                </div>
+                <div class="input-group">
+                    <label for="pob">Place of Birth:</label>
+                    <input type="text" id="pob" name="pob" placeholder="Enter place of birth">
+                    <span class="error" id="pobError"></span>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Account Details</legend>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="email">Email address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email">
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="input-group">
+                    <label for="confirmEmail">Confirm email address:</label>
+                    <input type="email" id="confirmEmail" name="confirmEmail" placeholder="Confirm email">
+                    <span class="error" id="confirmEmailError"></span>
+                </div>
+            </div>
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password">
+                    <span class="error" id="passwordError"></span>
+                </div>
+                <div class="input-group">
+                    <label for="confirmPassword">Confirm password:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password">
+                    <span class="error" id="confirmPasswordError"></span>
+                </div>
+            </div>
+        </fieldset>
+        <div class="button-container">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+    <div id="output"></div>
+    <script src="testing.js"></script>
+</body>
+  </section>
+
+
+
+
+          
+          
+                
+              
+              
+          
+              
+            
+
+
+              
+
+         
+
+    <footer>
+        <p>& copy; 2025 OMEGA Funeral Parlour | Designed for WEDE5020 POE</p>
+    </footer>
+    
+</body>
+</html>
